@@ -1,0 +1,17 @@
+.github/chatmodes/code.chatmode.md
+.github/chatmodes/orchestrator.chatmode.md
+.recycle/main_notebook.ipynb
+.recycle/main.py
+.recycle/main2.py
+core/__pycache__/__init__.cpython-313.pyc
+core/__pycache__/application_service.cpython-313.pyc
+core/__pycache__/document_processor.cpython-313.pyc
+core/__pycache__/extraction_engine.cpython-313.pyc
+core/__pycache__/model_interface.cpython-313.pyc
+docs/Coding_Standards.md
+docs/LangExtract_GUI_Design.md
+docs/LangExtract_GUI_Overview.md
+results/jsonl/12-2023.dvi_extraction_results_20250821_191149.jsonl
+results/jsonl/12-2023.dvi_extraction_results_20250821_205054.jsonl
+results/jsonl/12-2023.dvi_extraction_results_20250821_210606.jsonl
+results/jsonl/12-2023.dvi_extraction_results_20250821_220359.jsonl
